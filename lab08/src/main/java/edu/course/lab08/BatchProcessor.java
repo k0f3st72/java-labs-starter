@@ -39,7 +39,7 @@ public final class BatchProcessor<T, R> {
 
         List<Future<TaskResult<R>>> futures = new ArrayList<>(inputs.size());
         for (int i = 0; i < inputs.size(); i++) {
-            final int index = i;
+            final int index = i;    
             final T input = inputs.get(i);
             Callable<TaskResult<R>> task = () -> {
                 try {
